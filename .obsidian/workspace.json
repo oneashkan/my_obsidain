@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily/2025-09-28.md",
+                "file": "Uni/books.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2025-09-28"
+              "title": "books"
             }
           }
         ]
@@ -157,7 +157,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Daily/2025-09-28.md"
+                "file": "Uni/books.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -204,10 +204,11 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "b0511e4671f48e02",
+  "active": "87c82ab98491a889",
   "lastOpenFiles": [
-    "Untitled.base",
     "Daily/2025-09-28.md",
+    "Uni/books.md",
+    "Untitled.base",
     "Daily",
     "Welcome.md",
     "Uni",
